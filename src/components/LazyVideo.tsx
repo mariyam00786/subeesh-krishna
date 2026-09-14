@@ -42,7 +42,7 @@ export default function LazyVideo({
         });
       },
       {
-        rootMargin: "500px 0px 500px 0px", // Preload smoothly before it scrolls into view
+        rootMargin: "120px 0px 120px 0px", // Only load when user is actually approaching the card
         threshold: 0.05,
       }
     );
@@ -77,7 +77,7 @@ export default function LazyVideo({
         loop
         muted
         playsInline
-        preload="metadata"
+        preload={isInView ? "metadata" : "none"}
         onLoadedData={() => setIsLoaded(true)}
         className={`${className} transition-opacity duration-700 ${
           isLoaded ? "opacity-100" : "opacity-0"

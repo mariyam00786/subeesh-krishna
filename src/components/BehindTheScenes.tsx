@@ -64,7 +64,7 @@ export default function BehindTheScenes() {
                   alt={activeBtsModal.alt}
                   fill
                   sizes="(max-width: 896px) 100vw, 896px"
-                  quality={95}
+                  quality={82}
                   priority
                   className="object-contain"
                 />
@@ -130,7 +130,7 @@ function BtsCardItem({
         alt={item.alt}
         fill
         loading="lazy"
-        quality={90}
+        quality={75}
         onLoad={() => setIsLoaded(true)}
         sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, (max-width: 1024px) 33vw, (max-width: 1400px) 25vw, 380px"
         className={`object-cover transition-all duration-700 group-hover:scale-[1.02] ${
