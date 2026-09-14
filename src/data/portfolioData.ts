@@ -60,7 +60,7 @@ export const PORTFOLIO_DATA = {
   shortFilm: {
     badge: "FEATURED SHORT FILM",
     title: "KANI",
-    subtitle: "കണി • MALAYALAM MUSICAL SHORT FILM",
+    subtitle: "കനി • MALAYALAM MUSICAL SHORT FILM",
     logline: "A lyrical narrative exploring human connection, raw emotion, and music — captured through intimate handheld framing and textured chiaroscuro lighting.",
     youtubeId: "rQMB8u5hHNA",
     youtubeUrl: "https://youtu.be/rQMB8u5hHNA?si=zJLW08y3WTfXD8sJ",
@@ -68,7 +68,7 @@ export const PORTFOLIO_DATA = {
     credits: [
       { label: "Cinematography", value: "Subeesh Krishna" },
       { label: "Category", value: "Musical Short Film" },
-      { label: "Production", value: "Hopinez Stories" },
+      { label: "Production", value: "Hopinez Stories • WOV Productions" },
       { label: "Featuring", value: "Sourav Subramanian • Shibin Ojai" },
     ],
   },
