@@ -50,6 +50,19 @@ export default function Contact() {
             {contact.displayPhone}
           </a>
 
+          {/* CLIENT NOTE: WhatsApp link */}
+          {contact.whatsappUrl && (
+            <a
+              href={contact.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-pill w-full sm:w-auto hover:!border-[#25D366]/60 hover:!text-[#25D366]"
+              aria-label="Chat on WhatsApp"
+            >
+              WhatsApp
+            </a>
+          )}
+
           {/* CLIENT NOTE: Update Instagram link if needed */}
           <a
             href={contact.instagramUrl}

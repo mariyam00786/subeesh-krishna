@@ -2,6 +2,8 @@ import dynamic from "next/dynamic";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+
 const Services = dynamic(() => import("@/components/Services"), { ssr: true });
 const Projects = dynamic(() => import("@/components/Projects"), { ssr: true });
 const ShortFilm = dynamic(() => import("@/components/ShortFilm"), { ssr: true });
@@ -38,6 +40,9 @@ export default function Home() {
 
       {/* 7. Contact Section & Footer */}
       <Contact />
+
+      {/* 8. Floating WhatsApp Contact Button (appears on scroll) */}
+      <FloatingWhatsApp />
     </div>
   );
 }

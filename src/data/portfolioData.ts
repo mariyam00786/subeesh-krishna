@@ -28,6 +28,7 @@ export interface ContactInfo {
   email: string;
   phone: string;
   displayPhone: string;
+  whatsappUrl?: string;
   instagramUrl: string;
   vimeoUrl: string;
   youtubeUrl?: string;
@@ -262,6 +263,7 @@ export const PORTFOLIO_DATA = {
     email: "subeeshskt487@gmail.com",
     phone: "+919656387487",
     displayPhone: "+91 9656387487",
+    whatsappUrl: "https://wa.me/919656387487?text=Hi%20Subeesh,%20I'd%20like%20to%20discuss%20a%20project.",
     instagramUrl: "https://www.instagram.com/subeeshhh?igsi=MTcxc2Q1Mm1ubjJrcw==",
     vimeoUrl: "https://vimeo.com/user153672512",
     linkedinUrl: "https://www.linkedin.com/in/subeesh-krishna-b6a297198?utm_source=share_via&utm_content=profile&utm_medium=member_android",
