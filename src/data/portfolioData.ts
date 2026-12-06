@@ -345,13 +345,6 @@ export const PORTFOLIO_DATA = {
       type: "personal",
     },
     {
-      id: "pers-22",
-      brand: "RG Spices",
-      category: "Advertisement",
-      videoUrl: "/works/PERSONAL WROKS/RGSPICES.mp4",
-      type: "personal",
-    },
-    {
       id: "pers-23",
       brand: "Roasters",
       category: "Commercial",
