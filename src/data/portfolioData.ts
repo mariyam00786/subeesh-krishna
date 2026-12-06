@@ -374,7 +374,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "pers-26",
-      brand: "Culinary",
+      brand: "R G SPICES",
       category: "Brand Film",
       videoUrl: "/works/PERSONAL WROKS/Some flavours don’t need an introduction — they just need the right ingredients, the right balan (1).mp4",
       type: "personal",
