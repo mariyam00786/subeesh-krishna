@@ -64,7 +64,7 @@ export default function Projects() {
               initial={{ opacity: 0, y: 25 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.5, delay: index * 0.08 }}
+              transition={{ duration: 0.4, delay: (index % 2) * 0.06 }}
               onClick={() => setActiveModalProject(project)}
               className="group relative cinematic-ratio rounded-[10px] overflow-hidden border border-white/[0.08] bg-[#0A0A0A] cursor-pointer transition-all duration-300 hover:-translate-y-0.5 hover:scale-[1.01] hover:border-white/[0.18] hover:brightness-[1.04]"
               tabIndex={0}
